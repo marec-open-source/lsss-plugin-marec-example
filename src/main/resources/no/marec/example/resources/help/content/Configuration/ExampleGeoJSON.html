@@ -1,0 +1,79 @@
+<h1>GeoJSON example file</h1>
+<pre>
+{
+  "type": "FeatureCollection", "features": [
+  {
+    "type": "Feature",
+    "geometry": {"type": "Point", "coordinates": [3, 61.0]},
+    "properties": {
+      "point-size": 20
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {"type": "MultiPoint", "coordinates": [[4, 60.5], [4, 60.6], [4, 60.7], [4, 60.8]]},
+    "properties": {
+      "point-size": 10
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {"type": "LineString", "coordinates": [[0, 60], [1, 60], [0.5, 61]]},
+    "properties": {
+      "stroke": "#ff0000",
+      "stroke-opacity": 0.5,
+      "stroke-width": 5
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "MultiLineString", "coordinates": [
+        [[1, 59], [2, 59], [1.5, 60]],
+        [[2, 59], [3, 59], [2.5, 60]]
+      ]
+    },
+    "properties": {
+      "stroke": "#00ff00",
+      "stroke-width": 3
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {"type": "Polygon", "coordinates": [[0, 60], [1, 60], [0.5, 61], [0, 60]]},
+    "properties": {
+      "fill": "#cc00cc"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "MultiPolygon", "coordinates": [
+        [[1, 60], [2, 60], [1.5, 61], [1, 60]],
+        [[2, 60], [3, 60], [2.5, 61], [2, 60]]
+      ]
+    },
+    "properties": {
+      "fill": "#990099",
+      "fill-opacity": 0.3
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+      "type": "GeometryCollection", "geometries": [
+        {"type": "Point", "coordinates": [-1, 60.0]},
+        {"type": "LineString", "coordinates": [[-1, 60.0], [-2, 61.0]]},
+        {"type": "Polygon", "coordinates": [[0, 59.0], [-2, 59.0], [-2, 60], [0, 59]]}
+      ]
+    },
+    "properties": {
+      "point-color": "#0000ff",
+      "point-size": 10,
+      "stroke": "#ffff00",
+      "fill": "#cccc00"
+    }
+  }
+]
+}
+</pre>
