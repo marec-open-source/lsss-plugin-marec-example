@@ -1,11 +1,11 @@
 package no.marec.example.geojson;
 
-import com.fasterxml.jackson.databind.DeserializationFeature;
-import com.fasterxml.jackson.databind.json.JsonMapper;
 import no.marec.lsss.api.LsssAccess;
 import no.marec.lsss.api.util.ObjectFactory;
 import no.marec.lsss.api.util.observing.ObservableProperty;
 import no.marec.lsss.api.util.parameters.ConfigParameter;
+import tools.jackson.databind.DeserializationFeature;
+import tools.jackson.databind.json.JsonMapper;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -51,7 +51,7 @@ public final class GeoJsonLoader {
                         .map(file -> {
                             try {
                                 return jsonMapper.readValue(file.toFile(), GeoJson.class);
-                            } catch (IOException e) {
+                            } catch (Exception e) {
                                 Logger.getGlobal().log(Level.WARNING, "Error reading GeoJSON file " + file, e);
                                 return null;
                             }

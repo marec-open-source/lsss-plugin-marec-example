@@ -1,11 +1,11 @@
 package no.marec.example.echogramplot;
 
-import com.fasterxml.jackson.databind.DeserializationFeature;
-import com.fasterxml.jackson.databind.json.JsonMapper;
 import no.marec.example.MarecExampleDataConfig;
 import no.marec.lsss.api.LsssAccess;
 import no.marec.lsss.api.modules.EchogramPlotFunction;
 import no.marec.lsss.api.util.ObjectFactory;
+import tools.jackson.databind.DeserializationFeature;
+import tools.jackson.databind.json.JsonMapper;
 
 import java.io.IOException;
 import java.nio.file.Files;
